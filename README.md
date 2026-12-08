@@ -28,7 +28,7 @@ We designed a relational **Dataverse** data model paired with custom **Power App
 ![Scope Completeness Gate](images/scope_completeness_gate.png)
 ![WBS Generation Flow](images/wbs_generation_flow.png)
 ![Master Gantt Chart](images/project_gantt_chart.png)
-![Live Weekly Capacity Check](images/hr_capacity_dashboard.png)
+![Live Weekly Capacity Check](images/hr_capacity_dashboard.jpg)
 
 ## Repository Contents
 * `Brazos_Clinic_PMIS_Portfolio.pdf`: Full technical documentation covering Dataverse table designs, Power Apps validation rules, Power Automate flow diagrams, JSON schemas, and system benchmarks.
